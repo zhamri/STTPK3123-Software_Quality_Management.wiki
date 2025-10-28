@@ -70,6 +70,7 @@ NA
 
 
 ### 📚 Suggested Readings / Videos
+1. https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf
 1. https://en.wikiversity.org/wiki/Software_Process_Improvement_Models
 1. https://en.wikipedia.org/wiki/Personal_software_process
 1. https://en.wikipedia.org/wiki/Team_software_process
@@ -79,6 +80,9 @@ NA
 1. https://en.wikipedia.org/wiki/ISO_9000_family
 1. https://en.wikipedia.org/wiki/ISO/IEC_15504
 1. https://en.wikipedia.org/wiki/Scrum_(software_development)
+1. https://www.gob.mx/cms/uploads/attachment/file/922687/CMMI_for_development_.pdf
+1. https://processgroup.com/CMMI-Model-Quick-Reference-Guide_Digital-1024.pdf
+1. https://www.lbsnaa.gov.in/storage/uploads/NqUQtSRWeJr2CAKe6NLhhUNRN7R82Pw4Nzx2vChk.pdf
 
 
 
