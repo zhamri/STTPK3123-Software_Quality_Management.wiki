@@ -57,4 +57,37 @@ Measure project progress and productivity. Examples:
 7. Requirement Stability Index
    - Measures how often requirements change.
 
+## Metrics Used in SQA Plan
+An SQA Plan usually defines metrics such as:
+- Number of defects found in each testing phase
+- Review coverage (percentage of modules reviewed)
+- Regression defects
+- Code review defects per hour
+- Test pass/fail ratio
+- Configuration management errors
+>Metrics in SQA help track whether quality goals are met.
 
+## Characteristics of Good Metrics
+A good metric should be:
+- Measurable (quantitative, not subjective)
+- Repeatable (consistent results)
+- Relevant (useful for decision-making)
+- Low-cost to collect
+- Simple to understand
+- Actionable (leads to improvements)
+
+## Tools Used for Software Metrics
+- SonarQube (code quality, complexity, duplication)
+- JIRA (defect metrics, burndown charts)
+- Jenkins / GitHub Actions (CI/CD metrics)
+- JMeter (performance metrics)
+- Postman (API performance)
+- TestRail (test metrics)
+
+## Common Metric Problems
+You must be aware of these pitfalls:
+- Measuring the wrong thing
+- Misinterpreting data
+- Collecting too many metrics
+- Metrics used to blame people instead of improving process
+- Not linking metrics to business goals
