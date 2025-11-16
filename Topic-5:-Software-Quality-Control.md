@@ -1,3 +1,12 @@
+## Difference Between Quality Control and Quality Assurance
+| **Quality Control (QC)**       | **Quality Assurance (QA)**                   |
+| ------------------------------ | -------------------------------------------- |
+| Product-focused                | Process-focused                              |
+| Detects defects                | Prevents defects                             |
+| Conducted after implementation | Conducted throughout the development process |
+| Testing, inspections, reviews  | Process definition, standards, audits        |
+
+
 ### Goal
 
 
