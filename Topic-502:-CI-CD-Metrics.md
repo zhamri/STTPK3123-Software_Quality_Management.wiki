@@ -52,6 +52,37 @@ You must understand that CI/CD metrics help teams to:
    - Tests that sometimes pass and sometimes fail for no valid reason.
    >Flaky tests destroy trust in the CI/CD pipeline.
 
+## CI/CD Metrics in SQA Plan
+In Software Quality Management, CI/CD metrics support:
+- Quality control (tests, builds, deployments monitored automatically)
+- Quality assurance (process improvement, standardization)
+- Continuous improvement (PDCA applied to pipeline performance)
+
+Metrics typically included in an SQA Plan:
+- Build success rate
+- Deployment frequency
+- Code coverage
+- Defect leakage in CI
+- Test pass/fail rate
+- Time to detect & fix pipeline failures
+
+## Tools for Collecting CI/CD Metrics
+These tools automatically give metrics:
+- GitHub Actions → build failures, duration, success rate
+- GitLab CI/CD → pipeline analytics, DORA metrics
+- Jenkins → build time, success rate, test reports
+- SonarQube → code quality metrics, coverage
+- New Relic / Datadog → deployment and production health
+- Sentry / LogRocket → error rates, failure impact
+
+## Common CI/CD Metric Mistakes
+- Collecting too many metrics → noise
+- Using metrics to blame developers → kills DevOps culture
+- Ignoring trend analysis
+- Not linking metrics to business goals
+- Focusing only on speed, not stability
+
+
 
 
 
