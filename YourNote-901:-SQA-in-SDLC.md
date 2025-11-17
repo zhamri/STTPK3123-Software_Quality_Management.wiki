@@ -64,10 +64,53 @@ SQA must be built into the SDLC to:
 
 
 ## SQA in Agile Methodology
+Agile integrates SQA continuously. 
+- Key Agile SQA practices:
+  - Definition of Done (DoD)
+  - Continuous Integration / Continuous Delivery (CI/CD)
+  - Automated testing
+  - Pair programming
+  - Peer code reviews
+  - Sprint reviews & retrospectives
+  - Story refinement and acceptance criteria
+  - Test-driven development (TDD)
+- Purpose: Quality is built into every sprint.
 
+## SQA in Waterfall Methodology
+- Waterfall uses formal SQA checkpoints:
+  - Requirement reviews
+  - Design inspections
+  - Test document audits
+  - Quality gates between phases
+- Purpose: Ensures quality before moving to the next phase.
 
+## Tools Supporting SQA in Development Methodology
+Common tools:
+- Jira / Azure DevOps (process tracking)
+- GitHub / GitLab (code reviews, version control)
+- Jenkins / GitHub Actions (CI)
+- SonarQube (static code quality)
+- Selenium / JMeter (test automation)
 
+## Metrics Used to Monitor SQA Across SDLC
+These metrics help assess quality at different stages:
+- Defect density
+- Requirements stability index
+- Review effectiveness
+- Code complexity
+- Test coverage
+- MTTR / MTTF
+- Build success rate (CI/CD)
+- Defect leakage rate
 
+## Benefits of Integrating SQA Into Methodology
+- Early defect detection → lower cost
+- Better development discipline
+- Higher product reliability
+- Repeatable and predictable processes
+- Compliance with standards (ISO/IEC, CMMI, IEEE)
+- Improved communication & documentation
+- Supports DevOps and continuous quality
 
 
 
