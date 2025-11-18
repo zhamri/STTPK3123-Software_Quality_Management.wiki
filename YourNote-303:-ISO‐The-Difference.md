@@ -103,6 +103,8 @@ A mobile banking app is evaluated on:
 | **Scope**           | How software is built      | The quality of the final software |
 
 
+## References:
+1. https://iso25000.com/en/iso-25000-standards/iso-25010
 
 
 
