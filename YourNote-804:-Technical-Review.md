@@ -65,6 +65,16 @@ The typical roles:
 - Strengthens compliance with architecture and standards
 - Saves cost and time by preventing rework later
 
+## Difference: Technical Review vs Walkthrough vs Inspection
+| Feature         | **Inspection**       | **Walkthrough**          | **Technical Review**          |
+| --------------- | -------------------- | ------------------------ | ----------------------------- |
+| **Formality**   | Very formal          | Least formal             | Medium                        |
+| **Leader**      | Moderator            | Author                   | Technical lead                |
+| **Focus**       | Defect detection     | Understanding + feedback | Technical correctness         |
+| **Preparation** | Mandatory            | Minimal                  | Required                      |
+| **Roles**       | Many defined roles   | Few roles                | Several                       |
+| **Output**      | Formal defect report | Feedback, suggestions    | Defect list + recommendations |
+
 ## Tools Supporting Technical Reviews
 - GitHub/GitLab Pull Requests
 - JIRA (defect tracking)
