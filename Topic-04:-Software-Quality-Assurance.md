@@ -13,53 +13,53 @@ Students should be able to:
 
 ### 📌 Topics to Cover                               
 1. Introduction to Software Quality Assurance
-- Definition of SQA
-- Difference between SQA, QC, and Testing
-- Importance of SQA in SDLC
+   - Definition of SQA
+   - Difference between SQA, QC, and Testing
+   - Importance of SQA in SDLC
 
 2. Quality Tasks in Software Projects
-- Process monitoring
-- Standards compliance
-- Documentation review
-- Configuration management
-- Risk identification related to quality
+   - Process monitoring
+   - Standards compliance
+   - Documentation review
+   - Configuration management
+   - Risk identification related to quality
 
 3. Software Quality Goals
-- Functional correctness
-- Reliability
-- Maintainability
-- Usability
-- Performance
-- Compliance with standards (e.g., ISO/IEC)
+   - Functional correctness
+   - Reliability
+   - Maintainability
+   - Usability
+   - Performance
+   - Compliance with standards (e.g., ISO/IEC)
 
 4. Software Quality Assurance (SQA) Plan
-- Purpose of an SQA Plan
-- Typical contents:
-- Quality objectives
-- Standards and procedures
-- Roles and responsibilities
-- Review and audit schedules
-- Metrics and reporting
+   - Purpose of an SQA Plan
+   - Typical contents:
+   - Quality objectives
+   - Standards and procedures
+   - Roles and responsibilities
+   - Review and audit schedules
+   - Metrics and reporting
 
 5. Audit Types in Software Quality
-- Process Audit
-- Product Audit
-- System Audit
-- Internal vs External Audit
+   - Process Audit
+   - Product Audit
+   - System Audit
+   - Internal vs External Audit
 
 6. Audit Roles and Responsibilities
-- Auditor
-- Lead Auditor
-- Auditee (project team)
-- Management responsibilities
+   - Auditor
+   - Lead Auditor
+   - Auditee (project team)
+   - Management responsibilities
 
 7. Audit Process and Procedures
-- Audit planning
-- Audit execution
-- Evidence collection
-- Audit reporting
-- Corrective and preventive actions
-- Follow-up activities
+   - Audit planning
+   - Audit execution
+   - Evidence collection
+   - Audit reporting
+   - Corrective and preventive actions
+   - Follow-up activities
 
 ### 💪 Hands-on Activity
 1. Activity 1: Create a Mini SQA Plan (Group Work)
