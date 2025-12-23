@@ -33,7 +33,7 @@ Organizations follow documented procedures for:
 - Change management
 
 📌 Example standards:
-- ISO 9001
+- ISO/IEC 15504
 - CMMI
 
 
