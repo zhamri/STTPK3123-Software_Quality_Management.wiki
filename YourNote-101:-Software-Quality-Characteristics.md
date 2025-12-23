@@ -3,6 +3,8 @@ Software Quality Characteristics describe how good a software product is from th
 
 
 ## The 8 Core Software Quality Characteristics (ISO/IEC 25010)
+https://iso25000.com/en/iso-25000-standards/iso-25010
+
 #### 1. Functional Suitability
 Does the software do what it is supposed to do?
 - Functional completeness
