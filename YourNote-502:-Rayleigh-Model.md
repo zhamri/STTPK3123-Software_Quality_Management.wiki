@@ -69,3 +69,4 @@ Even though Rayleigh is not a direct QA activity, it supports quality management
 - Not accurate for very small or chaotic projects
 - Requires historical data to adjust the curve
 - Less effective when team size changes frequently
+- Agile / DevOps (continuous testing)
