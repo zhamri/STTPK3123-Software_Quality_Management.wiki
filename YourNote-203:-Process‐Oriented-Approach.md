@@ -111,6 +111,11 @@ Even Agile is process-oriented:
 | Focus    | How software is built | What software delivers |
 | Timing   | Throughout lifecycle  | Mostly at the end      |
 | Goal     | Prevent defects       | Detect defects         |
-| Examples | CMMI, ISO 9001        | ISO/IEC 25010          |
+| Examples | CMMI, ISO/IEC 15504   | ISO/IEC 25010          |
 
 
+## References:
+1. https://en.wikipedia.org/wiki/ISO/IEC_15504
+1. https://www.dqsglobal.com/en/certify/iso-iec-15504-spice-certification
+1. https://cfecert.com/iso-iec-15504-information-technology-and-software-process-assessment/
+1. https://www.researchgate.net/publication/227668602_ISOIEC_15504-Evolution_to_an_international_standard
