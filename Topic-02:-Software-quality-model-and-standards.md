@@ -5,11 +5,7 @@ To explain the major software quality models and standards used in the software 
 ### 🎯 Learning Objectives
 Students should be able to:
 1. Describe and compare the Boehm, FURPS, and McCall quality models.
-1. Explain how each model organises software quality attributes.
 1. Differentiate between product-oriented and process-oriented quality approaches.
-1. Discuss the relationship between quality models and software quality standards (e.g., ISO 9126, ISO/IEC 25010, ISO 9001).
-1. Apply a selected model to evaluate the quality of a software product or project.
-
 
 ### 📌 Topics to Cover                               
 1. Boehm, FURPS, and McCall Models
