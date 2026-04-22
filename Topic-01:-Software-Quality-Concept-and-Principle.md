@@ -7,9 +7,7 @@ Students should be able to:
 1. Define software quality from technical and customer perspectives.
 1. Explain the main challenges in achieving software quality.
 1. Identify and describe software quality characteristics based on international models such as ISO 9126 and ISO/IEC 25010.
-1. Discuss software quality factors that influence product and process quality.
-1. Apply quality concepts and principles to evaluate and improve software systems.
-
+1. Discuss quality concepts and software quality factors that influence product and process quality.
 
 ### 📌 Topics to Cover                               
 1. Defining Software Quality
