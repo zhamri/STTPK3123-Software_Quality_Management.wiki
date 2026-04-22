@@ -16,7 +16,12 @@ Software Quality Control is the set of activities that focus on detecting defect
 
 ### 🎯 Learning Objectives
 Students should be able to:
-
+1. Explain the concept of Software Quality Control and its role in the software lifecycle.
+1. Identify and apply basic quality tools for defect analysis and process improvement.
+1. Describe the role of CASE tools in supporting quality control activities.
+1. Differentiate between defect prevention and defect removal techniques.
+1. Explain software reliability and its importance in quality assessment.
+1. Interpret and apply the Rayleigh model in software defect distribution.
 
 
 ### 📌 Topics to Cover                               
