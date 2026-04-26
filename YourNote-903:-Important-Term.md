@@ -66,3 +66,37 @@ Epic
  │     ├── Task (technical work)
  │     └── Bug (issues found)
 ```
+
+# Sub-task (AgroKedah Example)
+### Story:
+Farmer submits aid application
+
+### Task:
+Create submission API
+
+### Sub-tasks:
+1. Define API endpoint
+1. Write controller method
+1. Validate input data
+1. Connect to database
+1. Test API using Postman
+
+### Hierarchy
+
+```
+Epic
+ ├── Story
+ │     ├── Task
+ │     │     ├── Sub-task
+ │     │     └── Sub-task
+ │     └── Task
+ ```
+
+### When to Use Sub-task
+1. Task is too big
+1. Work needs to be split among team members
+1. You want detailed tracking
+
+### When NOT to Use
+1. Don’t create sub-task for everything
+1. Avoid too many tiny items (over-fragmentation)
