@@ -58,3 +58,11 @@ Examples:
 | Story | User need   | Farmer submits application |
 | Task  | Work to do  | Create submission API      |
 | Bug   | Error       | Submit button not working  |
+
+## Relationship
+```
+Epic
+ ├── Story (user features)
+ │     ├── Task (technical work)
+ │     └── Bug (issues found)
+```
