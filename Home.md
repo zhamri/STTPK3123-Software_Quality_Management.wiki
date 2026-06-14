@@ -27,14 +27,15 @@ Upon completion of the course, students are able to:
 |     | Total                                            |    14   |
 
 ### Assessment Methods:
-| Method | Percentage                      |
-|:---|:-----------------------------------:|  
-|  Quiz 1             | 2.5%               |    
-|  Quiz 2             | 2.5%               |  
-|  Assignment 1       | 15%                |  
-|  Assignment 2       | 15%                |  
-|  Project.           | 25%                |  
-|  Final Examination  | 40%                | 
+| Method | Percentage                      |OBE|
+|:---|:-----------------------------------:|:---:|  
+|  Quiz 1             | 2.5%               | 20  |   
+|  Quiz 2             | 2.5%               |     |
+|  Assignment 1       | 15%                | 100 | 
+|  Assignment 2       | 15%                |     |
+|  Project            | 20%                | 50  | 
+|  Project Presentation | 5%               | 20  |
+|  Final Examination  | 40%                | 100 |
 
 ### References:
 1. Abu Sayed Mahfuz (2016). Software Quality Assurance: Integrating Testing, Security, and Audit (1st Ed.) :Auerbach Publications
