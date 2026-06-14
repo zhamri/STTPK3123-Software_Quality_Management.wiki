@@ -16,14 +16,15 @@ Upon completion of the course, students are able to:
 | No. | Topic                                            | Week(s) |
 |:---:|--------------------------------------------------|:-------:|
 |  1. | Software Quality Concept and Principle           |    1    |
-|  2. | Software quality model and standards             |    1    |
-|  3. | Software process improvement                     |    2    |
-|  4. | Software Quality Assurance                       |    2    |
-|  5. | Software Quality Control                         |    1    |
-|  6. | Quality Management System                        |    2    |
-|  7. | Software Metrics and Measurement                 |    2    |
-|  8. | Review and Inspections                           |    2    |
-|  9. | SQA in Software Development Methodology          |    1    |
+|  2. | Software Quality Model and Standards             |    1    |
+|  3. | Software Process Improvement                     |    1    |
+|  4. | Software Quality Management                      |    1    |
+|  5. | Software Quality Plan                            |    1    |
+|  6. | Software Quality Assurance                       |    2    |
+|  7. | Software Quality Control                         |    2    |
+|  8. | Software Metrics and Measurement                 |    2    |
+|  9. | Review and Inspections                           |    2    |
+| 10. | Quality Management System                        |    1    |
 |     | Total                                            |    14   |
 
 ### Assessment Methods:
