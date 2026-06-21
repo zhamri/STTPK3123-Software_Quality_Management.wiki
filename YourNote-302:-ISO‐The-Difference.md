@@ -105,6 +105,7 @@ A mobile banking app is evaluated on:
 
 ## References:
 1. https://iso25000.com/en/iso-25000-standards/iso-25010
+1. https://en.wikipedia.org/wiki/ISO_9000_family
 
 
 
