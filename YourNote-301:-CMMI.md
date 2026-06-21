@@ -143,3 +143,6 @@ CMMI supports Software Quality Management through:
 - Productivity
 - Customer satisfaction
 - Schedule performance
+
+## References:
+1. https://en.wikipedia.org/wiki/Capability_Maturity_Model_Integration
