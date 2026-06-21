@@ -113,3 +113,6 @@ Expected outcomes:
 - No continuous improvement
 - Poor integration with Agile
 - Metrics misused to punish developers
+
+## References:
+1. https://en.wikipedia.org/wiki/Quality_management_system
